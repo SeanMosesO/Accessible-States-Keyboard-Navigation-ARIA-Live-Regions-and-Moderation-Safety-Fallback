@@ -1,0 +1,3 @@
+moderation-fallback.png: Shows the triggered TRIGGER_MODERATION_BLOCK prompt, the styled role="alert" safety fallback banner ("This response was blocked by the content policy."), the Retry last response button, and programmatic focus restored to the message textarea.
+
+aria-live-region.png: Shows the DevTools Elements panel highlighting <div role="status" aria-live="polite" aria-atomic="true" class="sr-only"> along with its computed .sr-only CSS rules and Accessibility Tree attributes.
